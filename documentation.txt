@@ -1,0 +1,30 @@
+
+Chatbot Documentation – BCG GenAI Final Task
+
+Name: Vaishnavi
+
+Overview:
+This is a keyword-based financial chatbot created using Python. It is designed to answer financial queries using if-else statements based on static data analyzed in Task 1.
+
+How It Works:
+- The chatbot runs in Jupyter Notebook or a Python terminal.
+- The user types a question in any form (with or without punctuation or proper case).
+- The chatbot cleans the question and uses keywords to match predefined answers.
+- The conversation continues until the user types "exit".
+
+Predefined Topics:
+- Total revenue of Microsoft
+- Net income changes for Apple and Microsoft
+- Apple’s operating cash flow for 2024
+- Microsoft’s asset growth
+- Tesla’s revenue growth
+
+Features:
+- Ignores case sensitivity (e.g., "TOTAL REVENUE" works)
+- Ignores punctuation (e.g., "total revenue??")
+- Matches partial or messy input (e.g., "revenue microsoft")
+
+Limitations:
+- Only responds to a few predefined topics
+- Doesn't support typos, complex phrasing, or dynamic data
+
